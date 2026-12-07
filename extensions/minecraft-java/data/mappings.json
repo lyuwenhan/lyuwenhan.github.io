@@ -241,7 +241,7 @@
 			"displayName": "Wenhan Client",
 			"description": "Client-side utility collection.",
 			"versions": {
-				"26.3": "1.2.0"
+				"26.3": "1.2.1"
 			}
 		},
 		"who-i-am": {
@@ -926,6 +926,10 @@
 		"5d516ed00aa2860640ea13bffa9b913883417930": {
 			"id": "wenhan-client",
 			"version": "1.2.0"
+		},
+		"b35634b8d12342414c32e8d2ce65766ffaf26119": {
+			"id": "wenhan-client",
+			"version": "1.2.1"
 		},
 		"e9373af234358247e937b3153ae516e6beb46690": {
 			"id": "who-i-am",
